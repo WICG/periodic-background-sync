@@ -253,7 +253,7 @@ A {{PeriodicSyncManager}} has a <dfn>service worker registration</dfn> (a [=/ser
     1. Else:
       1. If |currentRegistration|'s [=periodic sync registration/minimum interval=] is different to |options|' {{BackgroundSyncOptions/minInterval}} member:
         1. Set |currentRegistration|'s [=periodic sync registration/minimum interval=] to |options|' {{BackgroundSyncOptions/minInterval}} member.
-      1. Else, if |currentRegistration|'s [=periodic sync registration/state=] is "`firing`", set |serviceWorkerRegistration|'s [=periodic sync registration/state=] to "`reregistered-while-firing`".
+      1. Else, if |currentRegistration|'s [=periodic sync registration/state=] is "`firing`", set |currentRegistration|'s [=periodic sync registration/state=] to "`reregistered-while-firing`".
       1. [=Resolve=] |promise|.
   </div>
 
