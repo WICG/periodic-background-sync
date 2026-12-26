@@ -317,7 +317,7 @@ Note: A user agent MAY impose a time limit on the lifetime extension and executi
       1. Wait for |continue| to be true.
       1. Let |origin| be the [=origin=] associated with |registration|'s [=periodic sync registration/service worker registration=].
       1. If |success| is true, set [=periodic sync scheduler/time of last fire=] for key |origin| to the current time.
-      1. If |success| is true or |retryCount| is greater than [=maximum number of retries=] or |registration|'s state is "`reregistered-while-firing`", then:
+      1. If |success| is true or |retryCount| is greater than or equal to [=maximum number of retries=] or |registration|'s state is "`reregistered-while-firing`", then:
         1. Set |registration|'s [=periodic sync registration/state=] to "`pending`".
         1. Set |registration|'s [=periodic sync registration/anchor time=] to a timestamp representing now.
         1. Abort these steps.
