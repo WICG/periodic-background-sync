@@ -307,7 +307,7 @@ Note: A user agent MAY impose a time limit on the lifetime extension and executi
     1. Let |continue| be false.
     1. Let |success| be false.
     1. [=Fire functional event=] "`periodicsync`" using {{PeriodicSyncEvent}} on |serviceWorkerRegistration| with [=PeriodicSyncEvent/tag=] set to |registration|'s [=periodic sync registration/tag=]. Let |dispatchedEvent|, an {{ExtendableEvent}}, represent the dispatched [=periodicsync event=] and run the following steps with |dispatchedEvent|:
-    1. Let |waitUntilPromise| be the result of [=waiting for all=] of |dispatchedEvent|'s [=extend lifetime promises=].
+    1. Let |waitUntilPromise| be the result of [=getting a promise to wait for all=] with |dispatchedEvent|'s [=extend lifetime promises=] and |dispatchedEvent|'s [=relevant realm=].
     1. React to the [=upon fulfillment|fulfillment=] of |waitUntilPromise| with the following steps:
       1. Set |success| to true.
       1. Set |continue| to true.
