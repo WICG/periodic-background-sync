@@ -28,7 +28,7 @@ spec:service-workers;
   type:dfn; for:/; text:service worker
 spec:web-background-sync;
   type:dfn; text:online
-spec:permissions-1; type:dict-member; text:name
+spec:permissions; type:dict-member; text:name
 spec:webidl; type:dfn; text:resolve
 spec:infra; type:dfn; text:list
 </pre>
@@ -46,7 +46,7 @@ Introduction {#intro}
   As this API relies on service workers, functionality provided by this API is only available in a [=secure context=].
 
   ## Example ## {#example}
-  Registering periodic background sync at a mininimum interval of one day from a [=browsing context=]:
+  Registering periodic background sync at a minimum interval of one day from a [=browsing context=]:
 
   <pre class="lang-js">
     async function registerPeriodicNewsCheck() {
